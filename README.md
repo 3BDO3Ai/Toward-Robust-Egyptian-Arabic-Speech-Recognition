@@ -1,4 +1,4 @@
-# Speech-to-Text (STT) System for Egyptian Dialect Using Wav2Vec2
+# Toward Robust Egyptian Arabic Speech Recognition: Fine-Tuning Wav2Vec2-XLSR with Joint WER/DER Evaluation in Real-World Conditions
 
 ## Project Overview
 
@@ -115,28 +115,3 @@ Download the dataset from the provided link and extract it into the respective d
 - When using GPU make sure CUDA is installed on your PC.
 - Use Jupiter on the Train and Test phases.
 - Ignore "It is strongly recommended to pass the ``sampling_rate`` argument to this function. Failing to do so can result in silent errors that might be hard to debug." This message will give you an output without any problem.
-
-## Our Team
-### Code Breakers
-
-Abdelrahman Ahmed Karim Mohammed
-
-Mohammed Usama Elhagari
-
-Manar Ashraf Ibrahim Eldesouky
-
-Ahmed Mohamed Mahmoud Elsayed
-
-Youssef Hatem Abd-Elmasen
-
-New Mansoura University
-
-LEVEL 2 & LEVEL 3
-
-Faculty of Computer Science and Engineering
-
-Artificial Intelligence Engineering Department
-
-Artificial Intelligence Science Department
-
-Computer Engineering Department
